@@ -10,4 +10,4 @@ All notes are shared under a fair use licence.
 
 The page below contains a library of useful links to CS Resources organised by topic
 
-- [Links to Useful Sites](https://github.com/finnwood/Computer-Science-Resources/blob/main/Links%20to%20Useful%20Sites.md#useful-links)
+- [Links to Useful Sites](https://github.com/JFinnTeacher/Computer-Science-Resources/blob/main/Links%20to%20Useful%20Sites.md#useful-links)
